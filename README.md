@@ -44,7 +44,7 @@ Acredito que a técnica (ETL, SQL, SAQL, Python) só tem valor quando orientada 
 
 ---
 
-### 🏆 Portfólio de Soluções Analíticas
+### 🏆 Portfólio de Soluções Analíticas e Automação de Processos
 
 #### 🔄 [Pipeline Automatizado & Dashboard: Pesquisa de Clima Organizacional (Power BI + Automate)](https://github.com/Lucas-Santana-BI/PesquisaClimaRH)
 Arquitetura end-to-end desenvolvida para automatizar a coleta, estruturação e análise da pesquisa de engajamento corporativo, sem intervenção manual.
@@ -77,6 +77,13 @@ Solução *serverless end-to-end* 100% integrada ao Google Workspace para extra�
 * **Execução Técnica:** Orquestração *serverless* nativa via **Google Apps Script** (ES6) monitorando arquivos no Drive, integração via requisições HTTP REST com a API do **Google Gemini** (PDF em Base64 para JSON estruturado), *fallback* em cascata de modelos com tratamento de *rate limit* (HTTP 429/503), saneamento contábil, injeção dinâmica de fórmulas e conexão direta com **3 Dashboards no Looker Studio**.
 * [*Ver case completo, dashboards e scripts de automação*](https://github.com/Lucas-Santana-BI/Automa-o_Ag-ncia_de_Viagens/tree/main)
 
+### 🤖 [Agente Virtual de Atendimento & Autoatendimento — Loja SEBRAE CE (IA + Prompt Engineering)](https://github.com/Lucas-Santana-BI/Agente-de-Relacionamento/tree/main)
+
+Solução conversacional orientada a dados desenvolvida para o canal de WhatsApp do e-commerce (Adobe Commerce), focada na resolução de demandas no primeiro contato e na redução de transbordos operacionais.
+
+* **Impacto de Negócio:** Alcance de **90,2% de taxa de retenção** no autoatendimento (resolução sem necessidade de intervenção humana), absorvendo dúvidas de catálogo, suporte técnico de acesso e gargalos de pagamento, além de desafogar a equipe de atendimento receptivo.
+* **Execução Técnica:** Diagnóstico operacional baseado em análise histórica de demandas, entrevistas com a equipe e imersão de 1 semana na linha de frente do atendimento. Estruturação de *System Prompt* com triagem orientada às 6 principais intenções de funil, protocolo condicional de contorno de objeções em 3 etapas (`Investigar` → `Propor Alternativa` → `Segunda Tentativa`) e regras estritas de *grounding* para prevenção de alucinação de URLs.
+* *[Ver case completo e arquitetura do System Prompt](https://github.com/Lucas-Santana-BI/Agente-de-Relacionamento/tree/main)*
 ---
 
 ### 🎓 Background Acadêmico & Especializações
